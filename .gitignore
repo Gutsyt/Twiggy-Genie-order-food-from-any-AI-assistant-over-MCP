@@ -33,3 +33,4 @@ Thumbs.db
 
 # Eval outputs (keep structure, ignore temp dumps)
 backend/app/evals/results/latest_*.json
+.neon

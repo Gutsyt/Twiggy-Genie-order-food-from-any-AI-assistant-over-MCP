@@ -12,7 +12,7 @@ DEFAULT_DATASET_DIR = ROOT_DIR / "dataset" / "twiggy_genie_v1"
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=str(ROOT_DIR / ".env"),
+        env_file=(str(ROOT_DIR / ".env"), str(ROOT_DIR / ".env.local")),
         env_file_encoding="utf-8",
         extra="ignore",
     )
